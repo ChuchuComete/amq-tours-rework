@@ -65,6 +65,8 @@ AMQ new repo/
 
 API with all the main tools to host a tour (solver)
 
+`uvicorn backend:app --reload` to run backend.
+
 ### Solver
 
 Create balanced teams
